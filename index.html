@@ -9,7 +9,7 @@
 <title>구내식당맵</title>
 <link href="https://fonts.googleapis.com/css2?family=Nanum+Gothic:wght@400;700;800&family=Black+Han+Sans&display=swap" rel="stylesheet"/>
 <link rel="icon" type="image/png" href="favicon.png?v=2"/>
-<meta name="description" content="외부인도 이용 가능한 구내식당 정보"/>
+<meta name="description" content="외부인 이용 가능한 구내식당 지도"/>
 <meta name="naver-site-verification" content="e098bbffb75c83432193ef396d99b0f952e19394" />
 <meta name="naver-site-verification" content="5b26289898f0ab632f0ac9f67b3d273d48dbb461" />  
 <meta name="google-site-verification" content="JDKegZrFYI9hBEawqQDKDbGz38uCKZ0jQlpd4Uz66us"/>
@@ -27,7 +27,7 @@
 <meta name="apple-mobile-web-app-title" content="구내식당맵"/>
 <link rel="apple-touch-icon" href="/logo.png?v=2"/>
 <meta property="og:title" content="구내식당맵"/>
-<meta property="og:description" content="직장인을 위한 점심 위키 | 전국 확대 중"/>
+<meta property="og:description" content="외부인 이용 가능한 구내식당 지도"/>
 <meta property="og:image" content="https://cafeteria-map.kr/og-image.png"/>
 <meta property="og:url" content="https://cafeteria-map.kr"/>
 <link rel="canonical" href="https://cafeteria-map.kr/"/>
@@ -85,11 +85,11 @@ body{font-family:'Nanum Gothic',sans-serif;background:var(--slate-50);color:var(
 
 .panel-handle{width:36px;height:4px;background:var(--slate-200);border-radius:999px;margin:10px auto 12px;}
 
-.panel-body{padding:0 16px 20px;}
+.panel-body{padding:0 18px 20px;}
 .panel-top{display:flex;justify-content:space-between;align-items:flex-start;margin-bottom:4px;}
-.panel-left h2{font-size:18px;font-weight:800;color:var(--slate-900);line-height:1.2;margin-bottom:2px;}
+.panel-left h2{font-size:16px;font-weight:800;color:var(--slate-900);line-height:1.2;margin-bottom:2px;}
 .panel-right{text-align:right;display:flex;flex-direction:column;align-items:flex-end;gap:2px;}
-.panel-price{font-size:17px;font-weight:800;color:var(--green);}
+.panel-price{font-size:15px;font-weight:800;color:var(--green);}
 .close-btn{background:none;border:none;cursor:pointer;color:var(--slate-300);padding:2px;}
 .close-btn:hover{color:var(--slate-500);}
 
@@ -111,14 +111,14 @@ body{font-family:'Nanum Gothic',sans-serif;background:var(--slate-50);color:var(
 .crowd-labels span.active-label{color:inherit;}
 
 /* 버튼 */
-.action-btns{display:flex;gap:12px;}
-.nav-btn{flex:1;background:var(--green);color:#fff;border:none;border-radius:14px;padding:13px;font-size:15px;font-family:'Black Han Sans',sans-serif;cursor:pointer;display:flex;align-items:center;justify-content:center;gap:8px;box-shadow:0 6px 16px rgba(5,150,105,0.25);transition:all .15s;}
+.action-btns{display:flex;gap:8px;}
+.nav-btn{flex:1;background:var(--green);color:#fff;border:none;border-radius:10px;padding:9px;font-size:12px;font-family:'Nanum Gothic',sans-serif;font-weight:700;cursor:pointer;display:flex;align-items:center;justify-content:center;gap:5px;box-shadow:0 3px 8px rgba(5,150,105,0.18);transition:all .15s;}
 .nav-btn:active{transform:scale(0.98);background:var(--green-dark);}
-.share-btn{width:46px;height:46px;background:var(--white);border:1.5px solid var(--slate-200);border-radius:12px;display:flex;align-items:center;justify-content:center;cursor:pointer;color:var(--slate-500);transition:all .15s;flex-shrink:0;}
-.share-btn:active{transform:scale(0.95);}
+.share-btn{flex:1;background:var(--white);border:1px solid var(--slate-200);border-radius:10px;padding:9px;font-size:12px;font-family:'Nanum Gothic',sans-serif;font-weight:700;cursor:pointer;display:flex;align-items:center;justify-content:center;gap:5px;color:var(--slate-700);transition:all .15s;}
+.share-btn:active{transform:scale(0.98);background:var(--slate-50);}
 
 /* 댓글 섹션 */
-.comment-section{padding:0 20px 4px;}
+.comment-section{padding:0 18px 4px;}
 .comment-title{font-size:13px;font-weight:800;color:var(--slate-800);margin-bottom:10px;display:flex;align-items:center;justify-content:space-between;}
 .comment-login-btn{display:flex;align-items:center;gap:6px;background:#FEE500;color:#1a1a1a;border:none;border-radius:10px;padding:8px 14px;font-size:13px;font-family:"Nanum Gothic",sans-serif;font-weight:700;cursor:pointer;width:100%;justify-content:center;margin-bottom:12px;}
 .comment-input-wrap{display:flex;gap:8px;margin-bottom:12px;}
@@ -126,7 +126,7 @@ body{font-family:'Nanum Gothic',sans-serif;background:var(--slate-50);color:var(
 .comment-avatar-placeholder{width:32px;height:32px;border-radius:50%;background:var(--slate-200);flex-shrink:0;}
 .comment-input{flex:1;border:1.5px solid var(--slate-200);border-radius:12px;padding:8px 12px;font-size:13px;font-family:"Nanum Gothic",sans-serif;outline:none;resize:none;height:38px;}
 .comment-input:focus{border-color:var(--green);}
-.comment-send-btn{background:var(--green);color:#fff;border:none;border-radius:10px;padding:8px 12px;font-size:12px;font-family:"Nanum Gothic",sans-serif;font-weight:700;cursor:pointer;flex-shrink:0;}
+.comment-send-btn{background:var(--green);color:#fff;border:none;border-radius:8px;padding:5px 10px;font-size:11px;font-family:"Nanum Gothic",sans-serif;font-weight:700;cursor:pointer;flex-shrink:0;}
 .comment-list{display:flex;flex-direction:column;gap:6px;max-height:140px;overflow-y:auto;margin-top:8px;}
 .comment-item{display:flex;align-items:flex-start;}
 .comment-item img{width:28px;height:28px;border-radius:50%;object-fit:cover;flex-shrink:0;}
@@ -178,35 +178,35 @@ body{font-family:'Nanum Gothic',sans-serif;background:var(--slate-50);color:var(
 #moverlay{display:none;position:fixed;inset:0;background:rgba(0,0,0,.45);z-index:500;align-items:flex-end;}
 @media(min-width:768px){#moverlay{align-items:flex-end;justify-content:center;}}
 #moverlay.open{display:flex;justify-content:center;}
-#modal{background:var(--white);border-radius:28px 28px 0 0;width:100%;max-width:500px;max-height:88vh;overflow-y:auto;overflow:hidden;}
-#modal-header{padding:20px 20px 16px;border-radius:28px 28px 0 0;}
-#modal-body{padding:16px 20px 30px;}
+#modal{background:var(--white);border-radius:22px 22px 0 0;width:100%;max-width:500px;max-height:88vh;overflow-y:auto;overflow:hidden;}
+#modal-header{padding:18px 18px 14px;border-radius:22px 22px 0 0;}
+#modal-body{padding:14px 18px 24px;}
 
 /* 신규 제보 모드 */
 #modal-header{background:var(--white);border-bottom:1px solid var(--slate-100);}
-#modal-header h2{font-size:20px;font-weight:800;margin-bottom:4px;color:var(--slate-900);display:flex;align-items:center;gap:8px;}
-#modal-header > p{font-size:13px;color:var(--slate-400);margin:0;}
+#modal-header h2{font-size:17px;font-weight:800;margin-bottom:4px;color:var(--slate-900);display:flex;align-items:center;gap:6px;}
+#modal-header > p{font-size:12px;color:var(--slate-400);margin:0;line-height:1.4;}
 
 /* 오류 제보 모드 */
 #modal.error-mode #modal-header{
-  background:linear-gradient(135deg,#fffbeb 0%,#fef3c7 100%);
-  border-bottom:2px solid #fcd34d;
-  border-radius:28px 28px 0 0;
+  background:#fffbeb;
+  border-bottom:1px solid #fcd34d;
+  border-radius:22px 22px 0 0;
 }
 #modal.error-mode #modal-header h2{color:#92400e;}
-#modal.error-mode #modal-header > p{color:#b45309;font-size:13px;}
+#modal.error-mode #modal-header > p{color:#b45309;font-size:12px;}
 
-.fg{margin-bottom:14px;}
-.fg label{display:block;font-size:12px;font-weight:700;color:var(--slate-500);margin-bottom:6px;}
-.fg input,.fg textarea,.fg select{width:100%;border:1.5px solid var(--slate-200);border-radius:14px;padding:12px 14px;font-size:14px;font-family:'Nanum Gothic',sans-serif;color:var(--slate-900);outline:none;background:var(--white);}
+.fg{margin-bottom:12px;}
+.fg label{display:block;font-size:11px;font-weight:700;color:var(--slate-500);margin-bottom:5px;}
+.fg input,.fg textarea,.fg select{width:100%;border:1px solid var(--slate-200);border-radius:10px;padding:10px 12px;font-size:13px;font-family:'Nanum Gothic',sans-serif;color:var(--slate-900);outline:none;background:var(--white);}
 .fg input:focus,.fg textarea:focus,.fg select:focus{border-color:var(--green);}
 #modal.error-mode .fg input:focus,
 #modal.error-mode .fg textarea:focus{border-color:#f59e0b;}
-.fg textarea{height:80px;resize:none;}
-.mbtns{display:flex;gap:10px;margin-top:20px;}
-.mcancel{flex:1;background:var(--slate-100);border:none;border-radius:14px;padding:14px;font-size:14px;font-family:'Nanum Gothic',sans-serif;cursor:pointer;color:var(--slate-500);font-weight:700;}
-.msubmit{flex:2;background:var(--green);color:#fff;border:none;border-radius:14px;padding:14px;font-size:14px;font-family:'Black Han Sans',sans-serif;cursor:pointer;box-shadow:0 4px 12px rgba(5,150,105,0.3);transition:background .15s;}
-#modal.error-mode .msubmit{background:#f59e0b;box-shadow:0 4px 12px rgba(245,158,11,0.35);}
+.fg textarea{height:55px;resize:none;line-height:1.5;}
+.mbtns{display:flex;gap:8px;margin-top:16px;}
+.mcancel{flex:1;background:var(--slate-100);border:none;border-radius:10px;padding:11px;font-size:13px;font-family:'Nanum Gothic',sans-serif;cursor:pointer;color:var(--slate-500);font-weight:700;}
+.msubmit{flex:2;background:var(--green);color:#fff;border:none;border-radius:10px;padding:11px;font-size:13px;font-family:'Nanum Gothic',sans-serif;font-weight:700;cursor:pointer;box-shadow:0 3px 8px rgba(5,150,105,0.2);transition:background .15s;}
+#modal.error-mode .msubmit{background:#f59e0b;box-shadow:0 3px 8px rgba(245,158,11,0.25);}
 #modal.error-mode .msubmit:active{background:#d97706;}
 
 </style>
@@ -216,11 +216,11 @@ body{font-family:'Nanum Gothic',sans-serif;background:var(--slate-50);color:var(
 <div id="toast"></div>
 
 <div id="confirm-overlay" style="display:none;position:fixed;inset:0;background:rgba(0,0,0,.45);z-index:600;align-items:center;justify-content:center;padding:20px;">
-  <div id="confirm-box" style="background:#fff;border-radius:20px;padding:24px 20px 20px;width:100%;max-width:340px;text-align:center;">
-    <div id="confirm-msg" style="font-size:15px;color:var(--slate-800);line-height:1.5;margin-bottom:20px;white-space:pre-line;"></div>
+  <div id="confirm-box" style="background:#fff;border-radius:16px;padding:20px 18px 16px;width:100%;max-width:320px;text-align:center;">
+    <div id="confirm-msg" style="font-size:13px;color:var(--slate-800);line-height:1.5;margin-bottom:16px;white-space:pre-line;"></div>
     <div style="display:flex;gap:8px;">
-      <button id="confirm-cancel" style="flex:1;background:var(--slate-100);border:none;border-radius:12px;padding:12px;font-size:14px;font-family:'Nanum Gothic',sans-serif;font-weight:700;color:var(--slate-500);cursor:pointer;">취소</button>
-      <button id="confirm-ok" style="flex:1;background:var(--green);color:#fff;border:none;border-radius:12px;padding:12px;font-size:14px;font-family:'Nanum Gothic',sans-serif;font-weight:700;cursor:pointer;">확인</button>
+      <button id="confirm-cancel" style="flex:1;background:var(--slate-100);border:none;border-radius:10px;padding:10px;font-size:13px;font-family:'Nanum Gothic',sans-serif;font-weight:700;color:var(--slate-500);cursor:pointer;">취소</button>
+      <button id="confirm-ok" style="flex:1;background:var(--green);color:#fff;border:none;border-radius:10px;padding:10px;font-size:13px;font-family:'Nanum Gothic',sans-serif;font-weight:700;cursor:pointer;">확인</button>
     </div>
   </div>
 </div>
@@ -232,7 +232,7 @@ body{font-family:'Nanum Gothic',sans-serif;background:var(--slate-50);color:var(
       <img src="logo.png?v=2" class="logo-img" alt="로고" onerror="this.style.display='none'"/>
       <div class="logo-text">
         <h1>구내식당맵</h1>
-        <p>직장인을 위한 점심 위키 | 전국 확대 중</p>
+        <p>외부인 이용 가능한 구내식당 지도</p>
       </div>
     </div>
     <button class="report-btn" onclick="openModal()">
@@ -274,7 +274,7 @@ body{font-family:'Nanum Gothic',sans-serif;background:var(--slate-50);color:var(
       <img src="logo.png?v=2" class="logo-img" alt="로고" onerror="this.style.display='none'"/>
       <div class="logo-text">
         <p style="font-size:19px;font-weight:800;color:var(--green-text);letter-spacing:-0.5px;">구내식당맵</p>
-        <p style="font-size:11px;color:var(--slate-400);margin-top:1px;">직장인을 위한 점심 위키 | 전국 확대 중</p>
+        <p style="font-size:11px;color:var(--slate-400);margin-top:1px;">외부인 이용 가능한 구내식당 지도</p>
       </div>
     </div>
     <button class="report-btn" onclick="openModal()">
@@ -357,54 +357,54 @@ body{font-family:'Nanum Gothic',sans-serif;background:var(--slate-50);color:var(
       </button>
     </div>
 
-    <div id="p-rating-wrap" style="margin-bottom:12px;font-size:13px;color:var(--slate-500);"></div>
-    <div style="display:flex;align-items:center;gap:4px;margin-bottom:10px;font-size:12px;color:var(--slate-500);">
-      <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#94a3b8" stroke-width="2" style="flex-shrink:0;"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+    <div id="p-rating-wrap" style="display:none;"></div>
+    <div style="display:flex;align-items:center;gap:4px;margin-bottom:6px;font-size:11px;color:var(--slate-500);">
+      <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="#94a3b8" stroke-width="2" style="flex-shrink:0;"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
       <span id="paddr" style="overflow:hidden;text-overflow:ellipsis;white-space:nowrap;flex:1;"></span>
-      <button onclick="copyAddress()" style="background:none;border:none;cursor:pointer;color:var(--slate-400);font-size:11px;font-weight:700;white-space:nowrap;display:flex;align-items:center;gap:2px;flex-shrink:0;">
-        <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg>
+      <button onclick="copyAddress()" style="background:none;border:none;cursor:pointer;color:var(--slate-400);font-size:10px;font-weight:700;white-space:nowrap;display:flex;align-items:center;gap:2px;flex-shrink:0;">
+        <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg>
         복사
       </button>
     </div>
-    <div style="display:flex;align-items:center;gap:12px;margin-bottom:16px;font-size:12px;color:var(--slate-500);">
+    <div style="display:flex;align-items:center;gap:10px;margin-bottom:12px;font-size:11px;color:var(--slate-500);">
       <span style="display:flex;align-items:center;gap:3px;">
-        <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#94a3b8" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+        <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="#94a3b8" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
         운영시간: <span id="phours" style="color:var(--slate-800);font-weight:700;"></span>
       </span>
       <span style="display:flex;align-items:center;gap:3px;">
-        <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#94a3b8" stroke-width="2"><polygon points="3 11 22 2 13 21 11 13 3 11"></polygon></svg>
+        <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="#94a3b8" stroke-width="2"><polygon points="3 11 22 2 13 21 11 13 3 11"></polygon></svg>
         현재거리: <span id="pdist" style="color:var(--slate-800);font-weight:700;">계산 중...</span>
       </span>
     </div>
-    <div id="menu-btn-wrap" style="display:none;margin-bottom:12px;">
-      <button onclick="openMenu()" style="width:100%;background:var(--green-light);color:var(--green-text);border:none;border-radius:12px;padding:11px;font-size:14px;font-family:'Nanum Gothic',sans-serif;font-weight:700;cursor:pointer;display:flex;align-items:center;justify-content:center;gap:6px;">
+    <div id="menu-btn-wrap" style="display:none;margin-bottom:10px;">
+      <button onclick="openMenu()" style="width:100%;background:var(--green-light);color:var(--green-text);border:none;border-radius:10px;padding:9px;font-size:13px;font-family:'Nanum Gothic',sans-serif;font-weight:700;cursor:pointer;display:flex;align-items:center;justify-content:center;gap:6px;">
         식단표 페이지로 이동
-        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg>
+        <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg>
       </button>
     </div>
 
     <div class="divider"></div>
     <div class="comment-section">
       <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:8px;">
-        <div style="display:flex;align-items:center;gap:6px;">
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="color:#059669;"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path></svg>
-          <span style="font-size:15px;font-weight:800;color:var(--slate-900);">댓글</span>
+        <div style="display:flex;align-items:center;gap:5px;">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="color:#059669;"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path></svg>
+          <span style="font-size:13px;font-weight:800;color:var(--slate-900);">댓글</span>
         </div>
-        <span id="comment-count" style="font-size:12px;color:var(--slate-500);background:var(--slate-100);padding:2px 10px;border-radius:20px;"></span>
+        <span id="comment-count" style="font-size:11px;color:var(--slate-500);background:var(--slate-100);padding:2px 9px;border-radius:20px;"></span>
       </div>
-      <div style="background:var(--slate-50);border:1px solid var(--slate-100);border-radius:14px;padding:10px;margin-bottom:8px;overflow:hidden;">
-        <div style="display:flex;align-items:center;gap:8px;margin-bottom:10px;padding-bottom:10px;border-bottom:1px solid var(--slate-200);">
-          <input type="text" id="comment-nickname" placeholder="닉네임" style="border:none;background:transparent;font-size:13px;font-family:'Nanum Gothic',sans-serif;outline:none;flex:1;min-width:0;color:var(--slate-900);"/>
-          <div id="star-rating" style="display:flex;gap:2px;flex-shrink:0;">
-            <span class="star-btn" onclick="setStar(1)" style="font-size:18px;cursor:pointer;color:#e2e8f0;line-height:1;">★</span>
-            <span class="star-btn" onclick="setStar(2)" style="font-size:18px;cursor:pointer;color:#e2e8f0;line-height:1;">★</span>
-            <span class="star-btn" onclick="setStar(3)" style="font-size:18px;cursor:pointer;color:#e2e8f0;line-height:1;">★</span>
-            <span class="star-btn" onclick="setStar(4)" style="font-size:18px;cursor:pointer;color:#e2e8f0;line-height:1;">★</span>
-            <span class="star-btn" onclick="setStar(5)" style="font-size:18px;cursor:pointer;color:#e2e8f0;line-height:1;">★</span>
+      <div style="background:var(--slate-50);border:1px solid var(--slate-100);border-radius:10px;padding:8px 10px;margin-bottom:8px;overflow:hidden;">
+        <div style="display:flex;align-items:center;gap:8px;margin-bottom:7px;padding-bottom:7px;border-bottom:1px solid var(--slate-200);">
+          <input type="text" id="comment-nickname" placeholder="닉네임" style="border:none;background:transparent;font-size:12px;font-family:'Nanum Gothic',sans-serif;outline:none;flex:1;min-width:0;color:var(--slate-900);"/>
+          <div id="star-rating" style="display:flex;gap:1px;flex-shrink:0;">
+            <span class="star-btn" onclick="setStar(1)" style="font-size:14px;cursor:pointer;color:#e2e8f0;line-height:1;">★</span>
+            <span class="star-btn" onclick="setStar(2)" style="font-size:14px;cursor:pointer;color:#e2e8f0;line-height:1;">★</span>
+            <span class="star-btn" onclick="setStar(3)" style="font-size:14px;cursor:pointer;color:#e2e8f0;line-height:1;">★</span>
+            <span class="star-btn" onclick="setStar(4)" style="font-size:14px;cursor:pointer;color:#e2e8f0;line-height:1;">★</span>
+            <span class="star-btn" onclick="setStar(5)" style="font-size:14px;cursor:pointer;color:#e2e8f0;line-height:1;">★</span>
           </div>
         </div>
         <div style="display:flex;align-items:center;gap:8px;min-width:0;">
-          <input type="text" id="comment-text" placeholder="방문한 구내식당의 후기를 남겨주세요!" style="flex:1;min-width:0;border:none;background:transparent;outline:none;font-size:13px;font-family:'Nanum Gothic',sans-serif;color:var(--slate-900);"/>
+          <input type="text" id="comment-text" placeholder="후기를 남겨주세요" style="flex:1;min-width:0;border:none;background:transparent;outline:none;font-size:12px;font-family:'Nanum Gothic',sans-serif;color:var(--slate-900);"/>
           <button class="comment-send-btn" onclick="submitComment()" style="flex-shrink:0;">등록</button>
         </div>
       </div>
@@ -415,11 +415,12 @@ body{font-family:'Nanum Gothic',sans-serif;background:var(--slate-50);color:var(
     <div class="divider"></div>
     <div class="action-btns">
       <button class="nav-btn" onclick="startNav()">
-        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polygon points="3 11 22 2 13 21 11 13 3 11"></polygon></svg>
-        길 찾기 시작
+        <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polygon points="3 11 22 2 13 21 11 13 3 11"></polygon></svg>
+        길 찾기
       </button>
       <button class="share-btn" onclick="shareLink()">
-        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="18" cy="5" r="3"></circle><circle cx="6" cy="12" r="3"></circle><circle cx="18" cy="19" r="3"></circle><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"></line><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"></line></svg>
+        <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="18" cy="5" r="3"></circle><circle cx="6" cy="12" r="3"></circle><circle cx="18" cy="19" r="3"></circle><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"></line><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"></line></svg>
+        공유하기
       </button>
     </div>
   </div>
@@ -436,10 +437,10 @@ body{font-family:'Nanum Gothic',sans-serif;background:var(--slate-50);color:var(
       <p id="modal-desc">구내식당 정보를 알려주시면, 확인 후 빠르게 반영할게요!</p>
     </div>
     <div id="modal-body">
-      <div class="fg"><label>식당 이름</label><input type="text" id="fn" placeholder="예: KBS 구내식당"/></div>
+      <div class="fg"><label>식당 이름</label><input type="text" id="fn" placeholder="예: 교직원공제회 식당"/></div>
       <div class="fg"><label>외부인 이용 가격</label><input type="text" id="fp" placeholder="예: 5,500원"/></div>
       <div class="fg"><label>외부인 이용 운영시간</label><input type="text" id="fh" placeholder="예: 11:30~14:00"/></div>
-      <div class="fg"><label>추가 정보 (선택)</label><textarea id="fcomment" placeholder="구내식당 주의사항을 자유롭게 적어주세요."></textarea></div>
+      <div class="fg"><label>추가 정보 (선택)</label><textarea id="fcomment" placeholder="구내식당의 주소와 식단표 보는 곳을 알려주세요."></textarea></div>
       <div class="mbtns">
         <button class="mcancel" onclick="closeModal()">취소</button>
         <button class="msubmit" id="modal-submit-btn" onclick="submitReport()">제보하기</button>
@@ -555,7 +556,7 @@ const cafeterias = [
   { id:80, lat:37.5345311263287, lng:127.138069098074, keyword:"강동세무서", name:"강동세무서 구내식당", price:6200, pl:"6,200원", crowd:55, open:true, hours:"12:00~13:00", address:"서울 강동구 천호대로 1139 지하1층" },
 
   // 서초
-  { id:81, lat:37.4994330086052, lng:127.00332933328, keyword:"서울지방조달청 서초", name:"서울지방조달청 구내식당", price:7000, pl:"7,000원", crowd:50, open:true, hours:"12:00~13:30", address:"서울 서초구 반포대로 217 서울지방조달청", menuType:"url", menuLink:"https://www.pps.go.kr/seoul/bbs/list.do?key=01319" },
+  { id:81, lat:37.4994330086052, lng:127.00332933328, keyword:"서울지방조달청 서초", name:"서울지방조달청 구내식당", price:6500, pl:"6,500원", crowd:55, open:true, hours:"12:00~13:30", address:"서울 서초구 반포대로 217 서울지방조달청", menuType:"url", menuLink:"https://www.pps.go.kr/seoul/bbs/list.do?key=01319" },
 
   // 강서/마곡
   { id:82, lat:37.56537440716144, lng:126.8407236352642, keyword:"강서우체국 서울", name:"강서우체국 구내식당", price:6000, pl:"6,000원", crowd:55, open:true, hours:"11:40~13:00", address:"서울 강서구 강서로 448 서울강서우체국" },
@@ -702,15 +703,6 @@ const cafeterias = [
   { id:210, lat:37.2099981433518, lng:127.096937243574, keyword:"밥앤쿡 화성 동탄순환대로", name:"밥앤쿡", price:9000, pl:"9,000원", crowd:50, open:true, hours:"11:00~14:00", address:"경기 화성시 동탄구 동탄순환대로 830", menuType:"insta", menuLink:"https://www.instagram.com/bobncook22" },
 
   { id:211, lat:37.564, lng:126.9793, keyword:"프리미엄직원식당 8호점", name:"프리미엄직원식당 8호점", price:8900, pl:"8,900원", crowd:50, open:true, hours:"11:00~14:00", address:"서울 중구 남대문로 109 지하1층" }
-,
-  { id:212, lat:37.5302, lng:127.1241, keyword:"강동구보건소 구내식당", name:"강동구보건소 구내식당", price:6700, pl:"6,700원", crowd:50, open:true, hours:"12:00~13:00", address:"서울특별시 강동구 성내로 25", menuType:"url", menuLink:"https://health.gangnam.go.kr/web/community/diet.do" }
-,
-  { id:213, lat:37.384910507805, lng:127.124672146785, keyword:"AK플라자 분당점 구내식당", name:"AK플라자 분당점 구내식당", price:6000, pl:"6,000원", crowd:50, open:true, hours:"11:00 ~ 14:00", address:"경기 성남시 분당구 황새울로360번길 35 지하 1층" }
-,
-  { id:214, lat:37.5005446, lng:127.0032342, keyword:"아펠가모 반포", name:"아펠가모 반포", price:8000, pl:"8,000원", crowd:50, open:true, hours:"11:30~13:30", address:"서울 서초구 반포대로 235" }
-,
-,
-  { id:216, lat:37.4880748, lng:126.9930123, keyword:"반포세무서 구내식당", name:"반포세무서 구내식당", price:7000, pl:"7,000원", crowd:50, open:true, hours:"12:00~13:00", address:"서울 서초구 방배로 163 6층" }
 ];
   let filter='all', map, overlays=[], resolvedData=[], currentCafe=null, userLat=null, userLng=null;
 
@@ -1058,10 +1050,10 @@ function openModal() {
   const modal = document.getElementById('modal');
   modal.classList.remove('error-mode');
   // 신규 제보 모드
-  document.getElementById('modal-title').innerHTML = '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#1a9e6e" stroke-width="2.5"><path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"></path><path d="M13.73 21a2 2 0 0 1-3.46 0"></path></svg> 제보하기';
+  document.getElementById('modal-title').innerHTML = '<svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#1a9e6e" stroke-width="2.5"><path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"></path><path d="M13.73 21a2 2 0 0 1-3.46 0"></path></svg> 제보하기';
   document.getElementById('modal-desc').textContent = '구내식당 정보를 알려주시면, 확인 후 빠르게 반영할게요!';
   document.getElementById('modal-submit-btn').textContent = '제보하기';
-  document.getElementById('fcomment').placeholder = '구내식당 주의사항을 자유롭게 적어주세요.';
+  document.getElementById('fcomment').placeholder = '구내식당의 주소와 식단표 보는 곳을 알려주세요.';
   document.getElementById('moverlay').classList.add('open');
 }
 
@@ -1075,7 +1067,7 @@ function reportError() {
   const modal = document.getElementById('modal');
   modal.classList.add('error-mode');
   // 오류 제보 모드
-  document.getElementById('modal-title').innerHTML = '<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#d97706" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0;margin-right:6px;"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"></path><line x1="12" y1="9" x2="12" y2="13"></line><line x1="12" y1="17" x2="12.01" y2="17"></line></svg>오류 제보';
+  document.getElementById('modal-title').innerHTML = '<svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#d97706" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0;margin-right:4px;"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"></path><line x1="12" y1="9" x2="12" y2="13"></line><line x1="12" y1="17" x2="12.01" y2="17"></line></svg>오류 제보';
   document.getElementById('modal-desc').textContent = '잘못된 정보가 있다면 알려주세요. 확인 후 빠르게 수정할게요!';
   document.getElementById('modal-submit-btn').textContent = '오류 제보';
   document.getElementById('fcomment').placeholder = '어떤 부분이 잘못됐는지 알려주세요!';
@@ -1135,38 +1127,33 @@ async function loadComments(cafeId) {
 
     if(!data || data.length === 0) {
       list.innerHTML = '<div class="comment-empty">첫 번째 댓글을 남겨보세요!</div>';
-      count.textContent = '';
-      if(ratingWrap) { ratingWrap.innerHTML = ''; ratingWrap.style.marginBottom = '0'; }
+      count.innerHTML = '';
+      if(ratingWrap) ratingWrap.style.display = 'none';
       return;
     }
 
     const rated = data.filter(c => c.rating);
     const totalCount = data.length;
-    if(ratingWrap) {
-      if(rated.length > 0) {
-        const avg = (rated.reduce((s, c) => s + c.rating, 0) / rated.length).toFixed(1);
-        const stars = '★'.repeat(Math.round(avg)) + '☆'.repeat(5 - Math.round(avg));
-        ratingWrap.innerHTML = `<span style="color:#f59e0b;font-weight:700;">${stars}</span> <span style="font-weight:700;">${avg}</span> <span style="color:var(--slate-400);">(댓글 ${totalCount}개)</span>`;
-      } else {
-        ratingWrap.innerHTML = `<span style="color:var(--slate-400);">댓글 ${totalCount}개</span>`;
-      }
-      ratingWrap.style.marginBottom = '4px';
+    if(ratingWrap) ratingWrap.style.display = 'none';
+    if(rated.length > 0) {
+      const avg = (rated.reduce((s, c) => s + c.rating, 0) / rated.length).toFixed(1);
+      count.innerHTML = `<span style="color:#f59e0b;">★</span> ${avg} <span style="color:var(--slate-400);">(${totalCount})</span>`;
+    } else {
+      count.textContent = totalCount + '개';
     }
-    count.textContent = data.length + '개';
     const myComments = JSON.parse(localStorage.getItem('my_comments') || '[]');
     list.innerHTML = data.map(c => {
       const time = new Date(c.created_at);
       const diff = Math.floor((Date.now() - time) / 60000);
-      const timeStr = diff < 1 ? '방금' : diff < 60 ? diff + '분 전' : diff < 1440 ? Math.floor(diff/60) + '시간 전' : diff < 10080 ? Math.floor(diff/1440) + '일 전' : `${time.getFullYear()}.${String(time.getMonth()+1).padStart(2,'0')}.${String(time.getDate()).padStart(2,'0')}`;
+      const timeStr = diff < 1 ? '방금' : diff < 60 ? diff + '분 전' : diff < 1440 ? Math.floor(diff/60) + '시간 전' : diff < 10080 ? Math.floor(diff/1440) + '일 전' : diff < 43200 ? Math.floor(diff/10080) + '주 전' : diff < 525600 ? Math.floor(diff/43200) + '개월 전' : Math.floor(diff/525600) + '년 전';
       const isMine = myComments.includes(c.id);
-      return `<div class="comment-item" id="comment-${c.id}" style="display:flex;align-items:flex-start;gap:6px;padding:7px 0;border-bottom:0.5px solid var(--slate-100);">
-        <div style="flex:1;font-size:13px;color:var(--slate-800);line-height:1.4;">
-          <span style="font-weight:700;color:var(--slate-700);margin-right:4px;">${c.nickname || '익명'}</span>
-          ${c.rating ? '<span style="color:#f59e0b;font-size:12px;margin-right:4px;">' + '★'.repeat(c.rating) + '</span>' : ''}
-          ${c.content}
-          <span style="color:var(--slate-400);font-size:11px;margin-left:4px;">${timeStr}</span>
+      return `<div class="comment-item" id="comment-${c.id}" style="padding:7px 0;border-bottom:0.5px solid var(--slate-100);">
+        <div style="display:flex;align-items:center;gap:5px;margin-bottom:2px;">
+          <span style="font-weight:700;color:var(--slate-700);font-size:12px;">${c.nickname || '익명'}</span>
+          ${c.rating ? '<span style="color:#f59e0b;font-size:11px;">' + '★'.repeat(c.rating) + '</span>' : ''}
+          ${isMine ? `<button onclick="deleteComment(${c.id})" style="background:none;border:none;cursor:pointer;color:#cbd5e1;font-size:12px;padding:0;margin-left:auto;">✕</button>` : ''}
         </div>
-        ${isMine ? `<button onclick="deleteComment(${c.id})" style="background:none;border:none;cursor:pointer;color:#cbd5e1;font-size:13px;padding:0;flex-shrink:0;">✕</button>` : ''}
+        <div style="font-size:12px;color:var(--slate-800);line-height:1.4;"> ${c.content} <span style="color:var(--slate-400);font-size:10px;margin-left:4px;">${timeStr}</span></div>
       </div>`;
     }).join('');
   } catch(e) {
@@ -1504,7 +1491,7 @@ async function loadFeed() {
       const dotColor = cafe ? getPinColor(cafe) : '#94a3b8';
       const time = new Date(c.created_at);
       const diff = Math.floor((Date.now() - time) / 60000);
-      const timeStr = diff < 1 ? '방금 전' : diff < 60 ? diff + '분 전' : diff < 1440 ? Math.floor(diff/60) + '시간 전' : diff < 10080 ? Math.floor(diff/1440) + '일 전' : `${time.getFullYear()}.${String(time.getMonth()+1).padStart(2,'0')}.${String(time.getDate()).padStart(2,'0')}`;
+      const timeStr = diff < 1 ? '방금 전' : diff < 60 ? diff + '분 전' : diff < 1440 ? Math.floor(diff/60) + '시간 전' : diff < 10080 ? Math.floor(diff/1440) + '일 전' : diff < 43200 ? Math.floor(diff/10080) + '주 전' : diff < 525600 ? Math.floor(diff/43200) + '개월 전' : Math.floor(diff/525600) + '년 전';
 
       const myComments = JSON.parse(localStorage.getItem('my_comments') || '[]');
       const isMine = myComments.includes(c.id);
@@ -1517,9 +1504,7 @@ async function loadFeed() {
           </div>
         </div>
         <div style="font-size:13px;color:var(--slate-800);line-height:1.4;">
-          <span style="font-weight:700;color:var(--slate-700);margin-right:4px;">${c.nickname || '익명'}</span>
-          ${c.rating ? '<span style="color:#f59e0b;font-size:12px;margin-right:4px;">' + '★'.repeat(c.rating) + '</span>' : ''}
-          ${c.content}
+          <span style="font-weight:700;color:var(--slate-700);display:inline-block;margin-right:6px;">${c.nickname || '익명'}</span>${c.rating ? '<span style="color:#f59e0b;font-size:12px;display:inline-block;margin-right:6px;">' + '★'.repeat(c.rating) + '</span>' : ''}<span>${c.content}</span>
         </div>
       </div>`;
     }).join('');
@@ -1544,19 +1529,33 @@ kakao.maps.load(function(){
   });
   const geocoder = new kakao.maps.services.Geocoder();
   const ps = new kakao.maps.services.Places();
-  let done = 0;
-  cafeterias.forEach(cafe => {
-    if(cafe.lat && cafe.lng) {
-      resolvedData.push(cafe);
-      done++;
-      if(done === cafeterias.length) {
-        render(resolvedData);
-        setTimeout(checkUrlParam, 300);
+  let renderScheduled = false;
+  let urlParamChecked = false;
+
+  function scheduleRender() {
+    if(renderScheduled) return;
+    renderScheduled = true;
+    requestAnimationFrame(() => {
+      renderScheduled = false;
+      render(resolvedData);
+      if(viewMode === 'list') renderList(resolvedData);
+      if(!urlParamChecked && resolvedData.length > 0) {
+        urlParamChecked = true;
+        setTimeout(checkUrlParam, 100);
       }
-      return;
-    }
+    });
+  }
+
+  // 1단계: 좌표 있는 식당 즉시 push → 바로 보이게
+  cafeterias.forEach(cafe => {
+    if(cafe.lat && cafe.lng) resolvedData.push(cafe);
+  });
+  scheduleRender();
+
+  // 2단계: 좌표 없는 식당만 비동기 geocoding, 완료될 때마다 render
+  cafeterias.forEach(cafe => {
+    if(cafe.lat && cafe.lng) return;
     const callback = function(result, status) {
-      done++;
       if(status === kakao.maps.services.Status.OK && result.length > 0){
         cafe.lat = parseFloat(result[0].y);
         cafe.lng = parseFloat(result[0].x);
@@ -1565,10 +1564,7 @@ kakao.maps.load(function(){
         cafe.lng = 126.9200 + (Math.random()-0.5)*0.01;
       }
       resolvedData.push(cafe);
-      if(done === cafeterias.length) {
-        render(resolvedData);
-        setTimeout(checkUrlParam, 300);
-      }
+      scheduleRender();
     };
     if(cafe.useKeyword) {
       ps.keywordSearch(cafe.keyword, callback);
@@ -1576,6 +1572,9 @@ kakao.maps.load(function(){
       geocoder.addressSearch(cafe.address, callback);
     }
   });
+
+  // 3단계: 혹시 API 응답이 안 돌아와도 5초 뒤 강제 render
+  setTimeout(scheduleRender, 5000);
 });
 </script>
 <script>
